@@ -1,1 +1,5 @@
-- Bases de prueba y .bak: guía para ver en SoftRestaurant los datos de una base recién creada o restaurada
+- Ya no llena la papelera de OneDrive ni la de Windows
+- Resumen: elige qué respaldar a mano (ventas, catálogos, base completa o solo una parte sin ventas: facturas, caja, gastos, compras, inventario)
+- Resumen: los días con error cuentan como "por respaldar"
+- Importar: avisa cuando en la carpeta no hay zips que se puedan importar
+- Pantalla de inicio con el estado de cada sucursal y mejoras de diseño en toda la app
