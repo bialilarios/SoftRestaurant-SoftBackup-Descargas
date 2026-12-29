@@ -1,6 +1,5 @@
-- Avisos por correo: la cuenta que envía ya viene puesta, solo se escribe la contraseña (con botón para verla y confirmación)
-- Agregar correo: eliges qué recibe (avisos de errores, respaldo correcto o reporte con estadísticas), cada cuándo y de qué sucursales
-- Reportes: totales nuevos; los montos de venta solo van si los marcas
-- Firma con logo al final de cada correo (se puede cambiar o quitar)
-- Copia de cada correo en la carpeta Enviados de la cuenta
-- Si falla el certificado del servidor de correo, dice por qué
+- Información rehecha: arriba la versión y cómo va el respaldo automático; abajo los ajustes en renglones cortos
+- Cambiar de disco va en su propia ventana y ya no ofrece las particiones chicas de Windows
+- Correo: ojito para ver la contraseña que se está escribiendo
+- Correo: se pueden agregar varias cuentas, cada una con su servidor, nombre y firma
+- Correo: el reporte puede ir con todas las sucursales juntas o uno por cada una
