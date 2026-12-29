@@ -1,5 +1,6 @@
-- Ya no llena la papelera de OneDrive ni la de Windows
-- Resumen: elige qué respaldar a mano (ventas, catálogos, base completa o solo una parte sin ventas: facturas, caja, gastos, compras, inventario)
-- Resumen: los días con error cuentan como "por respaldar"
-- Importar: avisa cuando en la carpeta no hay zips que se puedan importar
-- Pantalla de inicio con el estado de cada sucursal y mejoras de diseño en toda la app
+- Información: elige en qué disco se guarda SoftBackup (programa, configuración, bitácora y archivos temporales)
+- Al abrirlo por primera vez pregunta una sola vez dónde se queda; ya se actualiza solo aunque no esté en C:
+- Inicio avisa si los respaldos recientes todavía no suben a OneDrive
+- Horario automático: "Dar permiso / comprobar" también da el permiso para la prueba de restauración
+- Correo: siempre va cifrado y pide la contraseña otra vez si cambia la cuenta o el servidor
+- Bitácora: el aviso de horario de servicio ya no se repite cada hora
