@@ -1,3 +1,5 @@
-- Calendario: botón de recargar (o F5) que vuelve a revisar los zips y la base, y dice qué falta
-- Correos: CC y asunto en cada envío, como en un correo normal; la vista previa muestra Para y CC
-- Si el servidor rechaza un CC, a los demás sí les llega y queda anotado en el historial
+- Corregido: si abren a las 12 del día, el horario de servicio se guardaba como 12:00 a. m. y la base completa no salía. Se repara solo; revisa esa hora
+- La base completa que esperó por el horario de servicio sale en cuanto cierran
+- Horario de servicio más claro: abren a las, cierran a las y qué hacer mientras atienden
+- Recién instalado: ya no parece que falte algo; dice cuándo sale el primer respaldo
+- Excluir a mano todos los días pasados ya cuenta como decidido
