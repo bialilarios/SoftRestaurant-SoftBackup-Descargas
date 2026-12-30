@@ -1,9 +1,3 @@
-- Correo de respaldo correcto: eliges de qué avisa, si llega uno por respaldo o uno al terminar todo, y con qué detalles
-- Reportes: diarios, semanales o mensuales, con el periodo y los datos que elijas
-- Peso de ventas, catálogos y base completa por separado, y aparte el total en OneDrive
-- El monto de venta en el correo de respaldo correcto ahora es opcional
-- Instalación: se elige la carpeta y los accesos directos (escritorio y menú Inicio)
-- La hora se escribe, con botones a. m. / p. m., en 24 horas o de la lista
-- Barra y rueda con desplazamiento suave
-- Corregido: "Horario automático" seguía con ✖ después de activarlo, hasta guardar cambios
-- Qué respaldar: con Ventas marcada, lo demás del día sale como ya incluido
+- Corregido: el primer respaldo podía fallar completo con "Se han restablecido los resultados de conexión…"
+- Agregar correo: avisos de errores, respaldo correcto y reporte van cada uno en su pestaña
+- Respaldo correcto: de entrada llega un solo correo cuando ya se hizo todo (se puede cambiar)
