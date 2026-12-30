@@ -1,5 +1,9 @@
-- Información rehecha: arriba la versión y cómo va el respaldo automático; abajo los ajustes en renglones cortos
-- Cambiar de disco va en su propia ventana y ya no ofrece las particiones chicas de Windows
-- Correo: ojito para ver la contraseña que se está escribiendo
-- Correo: se pueden agregar varias cuentas, cada una con su servidor, nombre y firma
-- Correo: el reporte puede ir con todas las sucursales juntas o uno por cada una
+- Correo de respaldo correcto: eliges de qué avisa, si llega uno por respaldo o uno al terminar todo, y con qué detalles
+- Reportes: diarios, semanales o mensuales, con el periodo y los datos que elijas
+- Peso de ventas, catálogos y base completa por separado, y aparte el total en OneDrive
+- El monto de venta en el correo de respaldo correcto ahora es opcional
+- Instalación: se elige la carpeta y los accesos directos (escritorio y menú Inicio)
+- La hora se escribe, con botones a. m. / p. m., en 24 horas o de la lista
+- Barra y rueda con desplazamiento suave
+- Corregido: "Horario automático" seguía con ✖ después de activarlo, hasta guardar cambios
+- Qué respaldar: con Ventas marcada, lo demás del día sale como ya incluido
