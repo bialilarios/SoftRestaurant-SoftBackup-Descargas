@@ -1,5 +1,5 @@
-- Corregido: si abren a las 12 del día, el horario de servicio se guardaba como 12:00 a. m. y la base completa no salía. Se repara solo; revisa esa hora
-- La base completa que esperó por el horario de servicio sale en cuanto cierran
-- Horario de servicio más claro: abren a las, cierran a las y qué hacer mientras atienden
-- Recién instalado: ya no parece que falte algo; dice cuándo sale el primer respaldo
-- Excluir a mano todos los días pasados ya cuenta como decidido
+- Importar: al terminar bien, puede guardar la base completa ya con lo importado (Configurar > Copias de la base). Si no entró nada nuevo, no la saca
+- Importar: si las ventas llegan antes que su catálogo, lo espera; "una vez al día" se cumple cuando encuentra algo
+- Correos: los reportes llevan la sucursal en el asunto, para ordenarlos con reglas
+- Correos: se elige en qué orden van los apartados
+- Correo de importación: dice qué archivos entraron y luego la base completa que se exportó
