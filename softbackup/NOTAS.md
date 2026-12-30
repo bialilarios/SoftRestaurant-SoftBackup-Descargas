@@ -1,3 +1,3 @@
-- Corregido: el primer respaldo podía fallar completo con "Se han restablecido los resultados de conexión…"
-- Agregar correo: avisos de errores, respaldo correcto y reporte van cada uno en su pestaña
-- Respaldo correcto: de entrada llega un solo correo cuando ya se hizo todo (se puede cambiar)
+- Calendario: botón de recargar (o F5) que vuelve a revisar los zips y la base, y dice qué falta
+- Correos: CC y asunto en cada envío, como en un correo normal; la vista previa muestra Para y CC
+- Si el servidor rechaza un CC, a los demás sí les llega y queda anotado en el historial
